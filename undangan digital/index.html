@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Undangan Digital</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Backsound -->
+<audio id="music" loop>
+  <source src="assets/audio/the-way-you-look-at-me.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Cover -->
+<section class="cover">
+  <img src="assets/images/90.jpg" alt="Cover">
+  <h1>The Wedding Of</h1>
+  <div class="names">Ananda & Adinda</div>
+  <p>Sabtu, 17 September 2026</p>
+  <p>Kepada Yth: BD 0624</p>
+  <button onclick="playMusic()">Buka Undangan</button>
+</section>
+
+<!-- Countdown -->
+<section class="countdown" data-aos="fade-up">
+  <h2>Menuju Hari Acara</h2>
+  <div id="timer">
+    <div><span id="days">0</span> Hari</div>
+    <div><span id="hours">0</span> Jam</div>
+    <div><span id="minutes">0</span> Menit</div>
+    <div><span id="seconds">0</span> Detik</div>
+  </div>
+</section>
+
+<!-- Galeri -->
+<section class="gallery" data-aos="fade-up">
+  <h2>Galeri Foto</h2>
+  <div class="gallery-grid">
+    <img src="assets/images/11.jpg">
+    <img src="assets/images/12.jpg">
+    <img src="assets/images/13.jpg">
+    <img src="assets/images/15.jpg">
+    <img src="assets/images/20.jpg">
+  </div>
+</section>
+
+<!-- MAIN -->
+<div class="main" id="main">
+
+<section data-aos="fade-up">
+  <h2>Assalamu’alaikum Wr. Wb.</h2>
+  <p>Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri pernikahan kami.</p>
+</section>
+
+<section class="photo" data-aos="zoom-in">
+  <img src="assets/images/14.jpg" alt="Mempelai">
+</section>
+
+<section data-aos="fade-up">
+  <h2>Muhammad Ananda Putra</h2>
+  <p>Putra pertama Bapak Ali Saifudin & Ibu Siti Maimunah</p>
+</section>
+
+<section data-aos="fade-up">
+  <h2>Dengan</h2>
+</section>
+
+<section data-aos="fade-up">
+  <h2>Siti Adinda Putri</h2>
+  <p>Putri ketiga Bapak Saifullah & Ibu Komariyah</p>
+</section>
+
+<section data-aos="fade-up">
+  <h2>Akad & Resepsi</h2>
+  <p>📅 17 September 2026<br>⏰ 08.00 WIB<br>📍 Kutamara Megamendung, Bogor</p>
+</section>
+
+</div>
+
+<!-- Lokasi -->
+<section class="location" data-aos="fade-up">
+  <h2>Lokasi Acara</h2>
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=ISI_DARI_GOOGLE_MAPS"
+    width="400" 
+    height="400" 
+    style="border:0;" 
+    allowfullscreen 
+    loading="lazy">
+  </iframe>
+</section>
+
+<!-- RSVP -->
+<section class="rsvp" data-aos="fade-up">
+  <h2>Konfirmasi Kehadiran</h2>
+  <form>
+    <input type="text" placeholder="Nama" required>
+    <select required>
+      <option value="">Pilih Kehadiran</option>
+      <option>Hadir</option>
+      <option>Tidak Hadir</option>
+    </select>
+    <button type="submit">Kirim</button>
+  </form>
+</section>
+
+<!-- Amplop -->
+<section class="amplop" data-aos="fade-up">
+  <h2>Amplop Digital</h2>
+  <p id="rekening">BCA - 1234567890 a.n Nama</p>
+  <button onclick="copyRek()">Salin Nomor</button>
+</section>
+
+<!-- Gift -->
+<section class="gift" data-aos="fade-up">
+  <h2>Pojok Hadiah</h2>
+  <p>Jl. Contoh Alamat No. 10, Kota</p>
+</section>
+
+<!-- JS -->
+<script src="js/script.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 1000 });
+</script>
+
+</body>
+</html>

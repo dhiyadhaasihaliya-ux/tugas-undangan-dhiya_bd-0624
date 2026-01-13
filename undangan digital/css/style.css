@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #f7f7f7;
+  color: #333;
+  overflow-x: hidden;
+}
+
+
+/* COVER */
+.cover {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.cover img {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+
+.cover h1 {
+  margin-top: 20px;
+  font-size: 28px;
+}
+
+.names {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.cover button {
+  margin-top: 20px;
+  padding: 14px 32px;
+  border: none;
+  background: #c9a34e;
+  color: white;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+/* SECTION */
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #c9a34e;
+}
+
+/* COUNTDOWN */
+#timer {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+#timer div {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  width: 70px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#timer span {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* GALLERY */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 180px;        
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+
+/* PHOTO */
+.photo img {
+  width: 200px;
+  border-radius: 50%;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.btn-maps {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: #1a73e8;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-maps:hover {
+  background: #0f5bd6;
+  transform: scale(1.05);
+}
+
+
+/* RSVP */
+.rsvp form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 300px;
+  margin: auto;
+}
+
+.rsvp input,
+.rsvp select,
+.rsvp button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.rsvp button {
+  background: #c9a34e;
+  color: white;
+  border: none;
+}
+
+/* AMPL0P */
+.amplop button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  background: #c9a34e;
+  color: white;
+  border: none;
+}
+
+/* LOCATION */
+.location iframe {
+  border-radius: 12px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 600px) {
+  .names {
+    font-size: 26px;
+  }
+}
+
